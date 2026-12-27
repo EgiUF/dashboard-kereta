@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Penumpang Kereta Api Indonesia 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Dashboard Penumpang Kereta Api Indonesia</h1>
+    <p>Data nasional bulanan, <span id="periode">2026</span></p>
+  </header>
+
+  <main>
+    <p id="pesan" role="alert"></p>
+
+    <section class="kartu-grid">
+      <div class="kartu"><span>Total penumpang</span><strong id="total">-</strong></div>
+      <div class="kartu"><span>Rata-rata per bulan</span><strong id="rata">-</strong></div>
+      <div class="kartu"><span>Bulan tersibuk</span><strong id="ramai">-</strong></div>
+      <div class="kartu"><span>Perjalanan terjauh</span><strong id="jauh">-</strong></div>
+    </section>
+
+    <section class="chart-grid">
+      <article class="panel lebar">
+        <h2>Tren Jumlah Penumpang per Bulan</h2>
+        <p>Sumbu Y tidak dimulai dari nol agar perubahan terlihat.</p>
+        <div class="chart"><canvas id="lineChart" role="img" aria-label="Line chart jumlah penumpang per bulan"></canvas></div>
+      </article>
+      <article class="panel">
+        <h2>Total Penumpang per Layanan</h2>
+        <p>Jumlah sepanjang periode data.</p>
+        <div class="chart tinggi"><canvas id="barChart" role="img" aria-label="Bar chart total penumpang per layanan kereta"></canvas></div>
+      </article>
+      <article class="panel">
+        <h2>Komposisi Penumpang per Layanan</h2>
+        <p>Lainnya: kereta bandara, Sumatera dan Sulawesi, serta Whoosh.</p>
+        <div class="chart tinggi"><canvas id="pieChart" role="img" aria-label="Pie chart komposisi penumpang per layanan kereta"></canvas></div>
+      </article>
+      <article class="panel lebar">
+        <h2>Rata-rata Jarak Perjalanan per Penumpang</h2>
+        <p>Oranye menandai bulan dengan jarak tertinggi.</p>
+        <div class="chart"><canvas id="jarakChart" role="img" aria-label="Bar chart rata-rata jarak per bulan"></canvas></div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    Sumber: Badan Pusat Statistik,
+    <a href="https://www.bps.go.id/id/statistics-table/2/MjM1MyMy/penumpang-angkutan-kereta-api-nasional-bulanan.html">data nasional bulanan</a> dan
+    <a href="https://www.bps.go.id/id/statistics-table/2/NzIjMg==/jumlah-penumpang-kereta-api.html">data per layanan</a>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
