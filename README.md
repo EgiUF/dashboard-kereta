@@ -32,7 +32,3 @@ Buka folder proyek di VS Code, lalu jalankan `index.html` dengan ekstensi Live S
 
 https://dashboard-kereta.vercel.app/
 
-## Screenshot
-
-![Tampilan desktop](screenshots/desktop.png)
-![Tampilan smartphone](screenshots/mobile.png)
